@@ -15,7 +15,7 @@
 | `LANG` / `DIRECTION` / `WRITING_MODE` | 日本語なら `lang: ja`。日本語縦書きの例は `direction: ltr` と `writing-mode: vertical-rl`。言語と方向・縦横を混同しない。[§2](https://github.com/yo4e/YomPUB/blob/main/docs/spec/0.1-draft.1.md#2-header-not-yaml) |
 | `HEADING` | 最初の見出しを `# 第一章` 等にする。見出しを空にせず、深さを飛ばさず、引用やリストの外へ出す。[§4](https://github.com/yo4e/YomPUB/blob/main/docs/spec/0.1-draft.1.md#4-headings-chapters-and-toc) |
 | `RUBY` | 全角の `｜本文《読み》` を同じ行に書く。本文・読みを空にしない。文字としての記号はエスケープする。[§6](https://github.com/yo4e/YomPUB/blob/main/docs/spec/0.1-draft.1.md#6-ruby) |
-| `SPAN` | `{{en|ltr|text}}` の形・区切り・言語・方向を確認。改行や入れ子を避け、本文中の区切り記号をエスケープする。[§7](https://github.com/yo4e/YomPUB/blob/main/docs/spec/0.1-draft.1.md#7-isolated-languagedirection-text-run) |
+| `SPAN` | `{{en\|ltr\|text}}` の形・区切り・言語・方向を確認。改行や入れ子を避け、本文中の区切り記号をエスケープする。[§7](https://github.com/yo4e/YomPUB/blob/main/docs/spec/0.1-draft.1.md#7-isolated-languagedirection-text-run) |
 | `COVER` / `ALT` | `cover` と空でない `cover-alt` を一緒に書く。画像 alt にルビ・言語範囲・リンク等を入れない。[§2](https://github.com/yo4e/YomPUB/blob/main/docs/spec/0.1-draft.1.md#2-header-not-yaml) / [§5](https://github.com/yo4e/YomPUB/blob/main/docs/spec/0.1-draft.1.md#5-links-and-images) |
 | `LINK` / `LINK_TARGET` | 許可されたリンク先か、`#h-N` が実在するかを確認。見出し追加後は通し番号が変わる。[§4–5](https://github.com/yo4e/YomPUB/blob/main/docs/spec/0.1-draft.1.md#4-headings-chapters-and-toc) |
 | `ASSET_PATH` / `MISSING_FILE` / `IO` | `book.md` が直下にある本のフォルダを選ぶ。画像も一緒に置き、パスと名前（大文字小文字を含む）を一致させる。空白・`..`・外部 URL 等を使わない。[§5](https://github.com/yo4e/YomPUB/blob/main/docs/spec/0.1-draft.1.md#5-links-and-images) |
